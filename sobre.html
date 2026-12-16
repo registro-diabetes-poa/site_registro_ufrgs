@@ -7,18 +7,24 @@
   <meta name="description" content="O que é o Registro de Pessoas com Diabetes Mellitus — Porto Alegre: objetivos, tipo de registro, população-alvo e diferenciais." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
 <nav id="topnav">
-  <div class="wrap nav-inner">
-    <a class="nav-brand" href="index.html">
-      <span class="nav-brand-name">RPDM-PA</span>
+  <div class="nav-top">
+    <div class="wrap nav-top-inner">
+      <a class="nav-brand" href="index.html">
+        <img class="nav-mark" src="assets/ilustracoes/marca.svg" alt="" />
+        <span class="nav-brand-name">RPDM-PA</span>
+        <span class="nav-brand-full">Registro de Pessoas com Diabetes Mellitus — Porto Alegre</span>
+      </a>
       <span class="nav-brand-sub">UFRGS / SMS-PMPA</span>
-    </a>
-    <ul class="nav-links">
+    </div>
+  </div>
+  <div class="nav-bar">
+    <ul class="wrap nav-links">
       <li><a href="index.html">Início</a></li>
       <li><a href="sobre.html" class="active" aria-current="page">Sobre</a></li>
       <li><a href="dados.html">Dados</a></li>
@@ -26,41 +32,66 @@
       <li><a href="publicacoes.html">Publicações</a></li>
       <li><a href="transparencia.html">Transparência</a></li>
       <li><a href="equipe.html">Equipe</a></li>
-      <li><a href="contato.html">Contato</a></li>
+      <li class="nav-cta"><a href="contato.html">Contato</a></li>
     </ul>
   </div>
 </nav>
 
 <main class="main">
 
-<section id="sobre" class="section alt">
-  <div class="wrap">
-    <div class="section-header">
-      <div class="section-label">Sobre o Registro</div>
-      <h2 class="section-title">O que é o RPDM-PA?</h2>
+<section id="sobre">
+  <header class="banner banner-foto">
+    <div class="banner-bg" role="img" aria-label="Profissional de saúde medindo a glicemia capilar de uma pessoa com um glicosímetro"></div>
+    <div class="wrap banner-inner">
+      <div class="banner-box"><h1 class="banner-title">Sobre o Registro</h1></div>
     </div>
-    <p class="lede">O Registro de Pessoas com Diabetes Mellitus — Porto Alegre (RPDM-PA) é um projeto de pesquisa desenvolvido em parceria entre a Universidade Federal do Rio Grande do Sul (UFRGS), por meio do Programa de Pós-Graduação em Epidemiologia, e a Secretaria Municipal de Saúde de Porto Alegre (SMS). Trata-se de um sistema de informação longitudinal e de base populacional, criado para identificar, caracterizar e acompanhar ao longo do tempo as pessoas com diagnóstico de diabetes mellitus que vivem em Porto Alegre.</p>
-    <div class="photo"><img src="assets/hero-glicemia.jpg" alt="Profissional de saúde medindo a glicemia capilar de uma pessoa com um glicosímetro" /></div>
-    <div class="grid-2">
-      <div class="card"><h3>Objetivo</h3><p>Criar, a partir de dados assistenciais, regulatórios e de vigilância, um registro das pessoas com diabetes mellitus residentes no município de Porto Alegre / RS, Brasil.</p></div>
-      <div class="card"><h3>Tipo de registro</h3><p>Registro de base territorial e populacional, com cobertura do município de Porto Alegre. Não é um registro clínico restrito a uma unidade de saúde.</p></div>
-      <div class="card">
-        <h3>População de cobertura</h3>
-        <ul class="bullet-list">
-          <li>Residentes no município de Porto Alegre</li>
-          <li>Janela temporal histórica: a partir do ano de 2016</li>
-          <li>Ao menos um evento em saúde relacionado ao diabetes (atendimento, exame, prescrição, dispensação, internação etc.)</li>
-        </ul>
+  </header>
+
+  <div class="page-body">
+    <div class="wrap">
+      <div class="intro-split">
+        <h2 class="rule-title">O que é o RPDM-PA?</h2>
+        <p class="lede">O Registro de Pessoas com Diabetes Mellitus — Porto Alegre (RPDM-PA) é um projeto de pesquisa desenvolvido em parceria entre a Universidade Federal do Rio Grande do Sul (UFRGS), por meio do Programa de Pós-Graduação em Epidemiologia, e a Secretaria Municipal de Saúde de Porto Alegre (SMS). Trata-se de um sistema de informação longitudinal e de base populacional, criado para identificar, caracterizar e acompanhar ao longo do tempo as pessoas com diagnóstico de diabetes mellitus que vivem em Porto Alegre.</p>
       </div>
-      <div class="card">
-        <h3>Diferenciais</h3>
-        <ul class="bullet-list">
-          <li>Integração de múltiplas fontes de dados administrativos</li>
-          <li>Foco em equidade e determinantes sociais</li>
-          <li>Permite uma visão da epidemiologia do diabetes e o monitoramento pelos gestores da Secretaria Municipal de Saúde</li>
-          <li>Permite a produção de boletins e artigos científicos</li>
-          <li>Permite o estabelecimento de padrões de qualidade no atendimento</li>
-        </ul>
+      <div class="features">
+        <article class="feature">
+          <div class="feature-fig fig-blue"><img src="assets/ilustracoes/sobre-objetivo.svg" alt="" /></div>
+          <div class="feature-text">
+            <h3>Objetivo</h3>
+          <p>Criar, a partir de dados assistenciais, regulatórios e de vigilância, um registro das pessoas com diabetes mellitus residentes no município de Porto Alegre / RS, Brasil.</p>
+          </div>
+        </article>
+        <article class="feature">
+          <div class="feature-fig fig-teal"><img src="assets/ilustracoes/sobre-territorio.svg" alt="" /></div>
+          <div class="feature-text">
+            <h3>Tipo de registro</h3>
+          <p>Registro de base territorial e populacional, com cobertura do município de Porto Alegre. Não é um registro clínico restrito a uma unidade de saúde.</p>
+          </div>
+        </article>
+        <article class="feature">
+          <div class="feature-fig fig-yellow"><img src="assets/ilustracoes/sobre-populacao.svg" alt="" /></div>
+          <div class="feature-text">
+            <h3>População de cobertura</h3>
+          <ul class="bullet-list">
+            <li>Residentes no município de Porto Alegre</li>
+            <li>Janela temporal histórica: a partir do ano de 2016</li>
+            <li>Ao menos um evento em saúde relacionado ao diabetes (atendimento, exame, prescrição, dispensação, internação etc.)</li>
+          </ul>
+          </div>
+        </article>
+        <article class="feature">
+          <div class="feature-fig fig-coral"><img src="assets/ilustracoes/sobre-diferenciais.svg" alt="" /></div>
+          <div class="feature-text">
+            <h3>Diferenciais</h3>
+          <ul class="bullet-list">
+            <li>Integração de múltiplas fontes de dados administrativos</li>
+            <li>Foco em equidade e determinantes sociais</li>
+            <li>Permite uma visão da epidemiologia do diabetes e o monitoramento pelos gestores da Secretaria Municipal de Saúde</li>
+            <li>Permite a produção de boletins e artigos científicos</li>
+            <li>Permite o estabelecimento de padrões de qualidade no atendimento</li>
+          </ul>
+          </div>
+        </article>
       </div>
     </div>
   </div>
@@ -69,16 +100,17 @@
 </main>
 
 <footer>
-  <div class="wrap">
+  <div class="wrap footer-inner">
     <div class="footer-left">
+      <img class="footer-mark" src="assets/ilustracoes/marca.svg" alt="" />
       <strong>Registro de Pessoas com Diabetes Mellitus — Porto Alegre</strong>
       <p>UFRGS / PPGEPI / SMS-PMPA — Porto Alegre, RS</p>
     </div>
-    <div class="footer-links">
-      <a href="transparencia.html">Transparência</a>
-      <a href="metodologia.html">Metodologia</a>
-      <a href="contato.html">Contato</a>
-    </div>
+    <ul class="footer-links">
+      <li><a href="transparencia.html">Transparência</a></li>
+      <li><a href="metodologia.html">Metodologia</a></li>
+      <li><a href="contato.html">Contato</a></li>
+    </ul>
   </div>
 </footer>
 

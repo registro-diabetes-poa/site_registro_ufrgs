@@ -7,18 +7,24 @@
   <meta name="description" content="Registro de base populacional sobre quem são, onde estão e como é a trajetória de cuidado das pessoas com diabetes em Porto Alegre. UFRGS / PPGEPI / SMS-PMPA." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
 <nav id="topnav">
-  <div class="wrap nav-inner">
-    <a class="nav-brand" href="index.html">
-      <span class="nav-brand-name">RPDM-PA</span>
+  <div class="nav-top">
+    <div class="wrap nav-top-inner">
+      <a class="nav-brand" href="index.html">
+        <img class="nav-mark" src="assets/ilustracoes/marca.svg" alt="" />
+        <span class="nav-brand-name">RPDM-PA</span>
+        <span class="nav-brand-full">Registro de Pessoas com Diabetes Mellitus — Porto Alegre</span>
+      </a>
       <span class="nav-brand-sub">UFRGS / SMS-PMPA</span>
-    </a>
-    <ul class="nav-links">
+    </div>
+  </div>
+  <div class="nav-bar">
+    <ul class="wrap nav-links">
       <li><a href="index.html" class="active" aria-current="page">Início</a></li>
       <li><a href="sobre.html">Sobre</a></li>
       <li><a href="dados.html">Dados</a></li>
@@ -26,7 +32,7 @@
       <li><a href="publicacoes.html">Publicações</a></li>
       <li><a href="transparencia.html">Transparência</a></li>
       <li><a href="equipe.html">Equipe</a></li>
-      <li><a href="contato.html">Contato</a></li>
+      <li class="nav-cta"><a href="contato.html">Contato</a></li>
     </ul>
   </div>
 </nav>
@@ -37,75 +43,76 @@
   <div id="hero">
     <div class="hero-bg" role="img" aria-label="Vista aérea da orla do Guaíba, em Porto Alegre"></div>
     <div class="hero-inner">
-      <h1 class="hero-title">Registro de Pessoas com<br>Diabetes Mellitus — Porto Alegre</h1>
+      <h1 class="hero-title">Registro de Pessoas com <br>Diabetes Mellitus — Porto Alegre</h1>
       <p class="hero-question">Quem são, onde estão e como é a trajetória de cuidado das pessoas com diabetes em Porto Alegre?</p>
-      <a class="hero-cta" href="sobre.html">Conheça o Registro</a>
+      <a class="btn" href="sobre.html">Conheça o Registro</a>
     </div>
     <p class="hero-credit">Foto: Luciano Lanes / PMPA — Wikimedia Commons</p>
   </div>
 
-  <div class="hero-stats">
-    <div class="wrap hero-stats-inner">
-      <div class="stat-card">
-        <div class="stat-num">2016</div>
-        <div class="stat-label">Início da série histórica</div>
+  <!-- PAINÉIS SOBRE A FOTO -->
+  <div class="mosaic">
+    <div class="wrap mosaic-grid">
+      <div class="panel panel-sand">
+        <h2>Um registro das pessoas com diabetes em Porto Alegre</h2>
+        <img class="crowd" src="assets/ilustracoes/multidao.svg" alt="" />
       </div>
-      <div class="stat-card">
-        <div class="stat-num">—</div>
-        <div class="stat-label">Pessoas acompanhadas</div>
+      <div class="panel panel-coral panel-numeros">
+        <div class="stat"><span class="stat-num">2016</span><span class="stat-label">Início da série histórica</span></div>
+        <div class="stat"><span class="stat-num">—</span><span class="stat-label">Pessoas acompanhadas</span></div>
       </div>
+      <div class="panel panel-teal panel-sistemas">
+        <span class="pill">Sistemas de informação</span>
+        <h2>7 sistemas de informação</h2>
+        <p>O registro reúne dados da atenção primária, da regulação de consultas, exames e internações, da urgência e da mortalidade extraídos de 7 sistemas de informação.</p>
+        <a class="btn btn-white" href="metodologia.html#m-sources">Ver todas as fontes na Metodologia</a>
+      </div>
+      <ul class="panel panel-navy system-list">
+        <li><strong>e-SUS PEC</strong><span>Atendimentos e procedimentos da APS</span></li>
+        <li><strong>DIS</strong><span>Medicamentos dispensados</span></li>
+        <li><strong>GERCON</strong><span>Consultas especializadas, exames e programas de saúde</span></li>
+        <li><strong>GERINT</strong><span>Solicitações e faturamento de internações</span></li>
+        <li><strong>GERPAC</strong><span>Procedimentos de alta complexidade</span></li>
+        <li><strong>SIHO</strong><span>Atendimentos ambulatoriais de urgência</span></li>
+        <li><strong>SIM</strong><span>Registro de óbitos</span></li>
+      </ul>
     </div>
   </div>
 
-  <!-- OBJETIVO -->
-  <div class="section">
+  <!-- OBJETIVOS -->
+  <div class="objetivos">
     <div class="wrap">
-      <div class="section-header">
-        <h2 class="section-title">Um registro das pessoas com diabetes em Porto Alegre</h2>
+      <h2 class="rule-title">A partir do registro será possível:</h2>
+      <div class="card-row">
+        <article class="illus-card">
+          <div class="illus-card-fig fig-blue"><img src="assets/ilustracoes/obj-epidemiologia.svg" alt="" /></div>
+          <div class="illus-card-body">
+            <h3>Informação epidemiológica</h3>
+            <p>Gerar informações e parâmetros epidemiológicos que apoiem as políticas locais de vigilância em saúde, como prevalência, incidência e mortalidade.</p>
+          </div>
+        </article>
+        <article class="illus-card">
+          <div class="illus-card-fig fig-teal"><img src="assets/ilustracoes/obj-decisao.svg" alt="" /></div>
+          <div class="illus-card-body">
+            <h3>Apoio à decisão clínica</h3>
+            <p>Desenvolver soluções digitais para apoio à tomada de decisão clínica.</p>
+          </div>
+        </article>
+        <article class="illus-card">
+          <div class="illus-card-fig fig-coral"><img src="assets/ilustracoes/obj-ciencia.svg" alt="" /></div>
+          <div class="illus-card-body">
+            <h3>Produção científica</h3>
+            <p>Publicar artigos científicos descrevendo os passos na criação e no uso do RPDM-PA, os dados iniciais do registro e outros indicadores epidemiológicos derivados.</p>
+          </div>
+        </article>
       </div>
-      <h3 class="subhead">A partir do registro será possível:</h3>
-      <div class="grid-3">
-        <div class="card">
-          <h3>Informação epidemiológica</h3>
-          <p>Gerar informações e parâmetros epidemiológicos que apoiem as políticas locais de vigilância em saúde, como prevalência, incidência e mortalidade.</p>
-        </div>
-        <div class="card">
-          <h3>Apoio à decisão clínica</h3>
-          <p>Desenvolver soluções digitais para apoio à tomada de decisão clínica.</p>
-        </div>
-        <div class="card">
-          <h3>Produção científica</h3>
-          <p>Publicar artigos científicos descrevendo os passos na criação e no uso do RPDM-PA, os dados iniciais do registro e outros indicadores epidemiológicos derivados.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- FONTES DE DADOS (resumo) -->
-  <div class="section band">
-    <div class="wrap">
-      <div class="section-header">
-        <div class="section-label">Sistemas de informação</div>
-        <h2 class="section-title">7 sistemas de informação</h2>
-        <p class="section-desc">O registro reúne dados da atenção primária, da regulação de consultas, exames e internações, da urgência e da mortalidade extraídos de 7 sistemas de informação.</p>
-      </div>
-      <div class="system-list">
-        <div class="system"><strong>e-SUS PEC</strong><span>Atendimentos e procedimentos da APS</span></div>
-        <div class="system"><strong>DIS</strong><span>Medicamentos dispensados</span></div>
-        <div class="system"><strong>GERCON</strong><span>Consultas especializadas, exames e programas de saúde</span></div>
-        <div class="system"><strong>GERINT</strong><span>Solicitações e faturamento de internações</span></div>
-        <div class="system"><strong>GERPAC</strong><span>Procedimentos de alta complexidade</span></div>
-        <div class="system"><strong>SIHO</strong><span>Atendimentos ambulatoriais de urgência</span></div>
-        <div class="system"><strong>SIM</strong><span>Registro de óbitos</span></div>
-      </div>
-      <p class="center-link"><a class="text-link" href="metodologia.html#m-sources">Ver todas as fontes na Metodologia</a></p>
     </div>
   </div>
 
   <!-- LOGOS -->
   <div class="institutions">
     <div class="wrap">
-      <div class="section-label">Realização</div>
+      <h2 class="institutions-label">Realização</h2>
       <div class="logo-row">
         <img src="assets/logo-ufrgs-pb.png" class="logo-ufrgs" alt="UFRGS — Universidade Federal do Rio Grande do Sul" />
         <img src="assets/logo-ppgepi-pb.png" class="logo-ppgepi" alt="PPGEPI — Programa de Pós-Graduação em Epidemiologia" />
@@ -118,16 +125,17 @@
 </main>
 
 <footer>
-  <div class="wrap">
+  <div class="wrap footer-inner">
     <div class="footer-left">
+      <img class="footer-mark" src="assets/ilustracoes/marca.svg" alt="" />
       <strong>Registro de Pessoas com Diabetes Mellitus — Porto Alegre</strong>
       <p>UFRGS / PPGEPI / SMS-PMPA — Porto Alegre, RS</p>
     </div>
-    <div class="footer-links">
-      <a href="transparencia.html">Transparência</a>
-      <a href="metodologia.html">Metodologia</a>
-      <a href="contato.html">Contato</a>
-    </div>
+    <ul class="footer-links">
+      <li><a href="transparencia.html">Transparência</a></li>
+      <li><a href="metodologia.html">Metodologia</a></li>
+      <li><a href="contato.html">Contato</a></li>
+    </ul>
   </div>
 </footer>
 

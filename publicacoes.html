@@ -7,18 +7,24 @@
   <meta name="description" content="Artigos científicos, boletins epidemiológicos, TCCs, dissertações e apresentações em eventos do Registro de Pessoas com Diabetes Mellitus — Porto Alegre." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
 <nav id="topnav">
-  <div class="wrap nav-inner">
-    <a class="nav-brand" href="index.html">
-      <span class="nav-brand-name">RPDM-PA</span>
+  <div class="nav-top">
+    <div class="wrap nav-top-inner">
+      <a class="nav-brand" href="index.html">
+        <img class="nav-mark" src="assets/ilustracoes/marca.svg" alt="" />
+        <span class="nav-brand-name">RPDM-PA</span>
+        <span class="nav-brand-full">Registro de Pessoas com Diabetes Mellitus — Porto Alegre</span>
+      </a>
       <span class="nav-brand-sub">UFRGS / SMS-PMPA</span>
-    </a>
-    <ul class="nav-links">
+    </div>
+  </div>
+  <div class="nav-bar">
+    <ul class="wrap nav-links">
       <li><a href="index.html">Início</a></li>
       <li><a href="sobre.html">Sobre</a></li>
       <li><a href="dados.html">Dados</a></li>
@@ -26,75 +32,83 @@
       <li><a href="publicacoes.html" class="active" aria-current="page">Publicações</a></li>
       <li><a href="transparencia.html">Transparência</a></li>
       <li><a href="equipe.html">Equipe</a></li>
-      <li><a href="contato.html">Contato</a></li>
+      <li class="nav-cta"><a href="contato.html">Contato</a></li>
     </ul>
   </div>
 </nav>
 
 <main class="main">
 
-<section id="publicacoes" class="section">
-  <div class="wrap">
-    <div class="section-header">
-      <div class="section-label">Publicações</div>
-      <h2 class="section-title">Produção científica e técnica</h2>
-      <p class="section-desc">Artigos, boletins epidemiológicos, trabalhos acadêmicos e apresentações em eventos produzidos no âmbito do Registro de Pessoas com Diabetes Mellitus — Porto Alegre.</p>
+<section id="publicacoes">
+  <header class="banner banner-coral">
+    <div class="wrap banner-inner">
+      <h1 class="banner-title">Publicações</h1>
+      <img class="banner-art" src="assets/ilustracoes/banner-publicacoes.svg" alt="" />
     </div>
-    <div class="pub-tabs-wrap">
-      <input type="radio" name="pubtab" id="tab-artigos" checked />
-      <input type="radio" name="pubtab" id="tab-boletins" />
-      <input type="radio" name="pubtab" id="tab-tccs" />
-      <input type="radio" name="pubtab" id="tab-apresentacoes" />
-      <div class="pub-tabs">
-        <label for="tab-artigos">Artigos</label>
-        <label for="tab-boletins">Boletins epidemiológicos</label>
-        <label for="tab-tccs">TCCs e dissertações</label>
-        <label for="tab-apresentacoes">Apresentações em eventos</label>
+  </header>
+
+  <div class="page-body page-gray">
+    <div class="wrap">
+      <div class="page-head">
+        <h2 class="rule-title">Produção científica e técnica</h2>
+        <p class="page-desc">Artigos, boletins epidemiológicos, trabalhos acadêmicos e apresentações em eventos produzidos no âmbito do Registro de Pessoas com Diabetes Mellitus — Porto Alegre.</p>
       </div>
-      <div id="artigos" class="pub-pane">
-        <div class="pub-list">
-          <div class="pub-item">
-            <span class="tag">Publicado</span>
-            <h4 lang="en">The Development of the Municipal Registry of People with Diabetes in Porto Alegre, Brazil</h4>
-            <p>Dal Moro R, Helal L, Almeida L, Osório J, Schmidt MI, Mengue S, Duncan BB. Journal of Clinical Medicine. 2024;13(10):2783. <a href="https://doi.org/10.3390/jcm13102783">doi:10.3390/jcm13102783</a></p>
+      <div class="pub-tabs-wrap">
+        <input type="radio" name="pubtab" id="tab-artigos" checked />
+        <input type="radio" name="pubtab" id="tab-boletins" />
+        <input type="radio" name="pubtab" id="tab-tccs" />
+        <input type="radio" name="pubtab" id="tab-apresentacoes" />
+        <div class="pub-tabs">
+          <label for="tab-artigos">Artigos</label>
+          <label for="tab-boletins">Boletins epidemiológicos</label>
+          <label for="tab-tccs">TCCs e dissertações</label>
+          <label for="tab-apresentacoes">Apresentações em eventos</label>
+        </div>
+        <div id="artigos" class="pub-pane">
+          <div class="pub-list">
+            <div class="pub-item">
+              <span class="tag">Publicado</span>
+              <h4 lang="en">The Development of the Municipal Registry of People with Diabetes in Porto Alegre, Brazil</h4>
+              <p>Dal Moro R, Helal L, Almeida L, Osório J, Schmidt MI, Mengue S, Duncan BB. Journal of Clinical Medicine. 2024;13(10):2783. <a href="https://doi.org/10.3390/jcm13102783">doi:10.3390/jcm13102783</a></p>
+            </div>
           </div>
         </div>
-      </div>
-      <div id="boletins" class="pub-pane">
-        <div class="pub-list">
-          <div class="pub-item">
-            <span class="tag">Em elaboração</span>
-            <h4>Boletim Epidemiológico n.º 1 — Diabetes em Porto Alegre: panorama inicial</h4>
-            <p>Estimativas de prevalência por distrito sanitário e perfil demográfico dos casos identificados.</p>
+        <div id="boletins" class="pub-pane">
+          <div class="pub-list">
+            <div class="pub-item">
+              <span class="tag">Em elaboração</span>
+              <h4>Boletim Epidemiológico n.º 1 — Diabetes em Porto Alegre: panorama inicial</h4>
+              <p>Estimativas de prevalência por distrito sanitário e perfil demográfico dos casos identificados.</p>
+            </div>
           </div>
         </div>
-      </div>
-      <div id="tccs" class="pub-pane">
-        <div class="pub-list">
-          <div class="pub-item">
-            <span class="tag tag-green">Em andamento</span>
-            <h4>[Título do TCC ou dissertação]</h4>
-            <p>Autor — Curso / Programa — UFRGS — Ano</p>
+        <div id="tccs" class="pub-pane">
+          <div class="pub-list">
+            <div class="pub-item">
+              <span class="tag tag-green">Em andamento</span>
+              <h4>[Título do TCC ou dissertação]</h4>
+              <p>Autor — Curso / Programa — UFRGS — Ano</p>
+            </div>
           </div>
         </div>
-      </div>
-      <div id="apresentacoes" class="pub-pane">
-        <div class="pub-list">
-          <div class="pub-item">
-            <h4>Conferência sobre Registros de Diabetes tipo 1</h4>
-            <p>[Título da apresentação, data e local]</p>
-          </div>
-          <div class="pub-item">
-            <h4>Marca Zero PPSUS FAPERGS</h4>
-            <p>[Título da apresentação, data e local]</p>
-          </div>
-          <div class="pub-item">
-            <h4>East Meets West</h4>
-            <p>[Título da apresentação, data e local]</p>
-          </div>
-          <div class="pub-item">
-            <h4>Encontro de Registros de Diabetes</h4>
-            <p>[Título da apresentação, data e local]</p>
+        <div id="apresentacoes" class="pub-pane">
+          <div class="pub-list">
+            <div class="pub-item">
+              <h4>Conferência sobre Registros de Diabetes tipo 1</h4>
+              <p>[Título da apresentação, data e local]</p>
+            </div>
+            <div class="pub-item">
+              <h4>Marca Zero PPSUS FAPERGS</h4>
+              <p>[Título da apresentação, data e local]</p>
+            </div>
+            <div class="pub-item">
+              <h4>East Meets West</h4>
+              <p>[Título da apresentação, data e local]</p>
+            </div>
+            <div class="pub-item">
+              <h4>Encontro de Registros de Diabetes</h4>
+              <p>[Título da apresentação, data e local]</p>
+            </div>
           </div>
         </div>
       </div>
@@ -105,16 +119,17 @@
 </main>
 
 <footer>
-  <div class="wrap">
+  <div class="wrap footer-inner">
     <div class="footer-left">
+      <img class="footer-mark" src="assets/ilustracoes/marca.svg" alt="" />
       <strong>Registro de Pessoas com Diabetes Mellitus — Porto Alegre</strong>
       <p>UFRGS / PPGEPI / SMS-PMPA — Porto Alegre, RS</p>
     </div>
-    <div class="footer-links">
-      <a href="transparencia.html">Transparência</a>
-      <a href="metodologia.html">Metodologia</a>
-      <a href="contato.html">Contato</a>
-    </div>
+    <ul class="footer-links">
+      <li><a href="transparencia.html">Transparência</a></li>
+      <li><a href="metodologia.html">Metodologia</a></li>
+      <li><a href="contato.html">Contato</a></li>
+    </ul>
   </div>
 </footer>
 

@@ -7,18 +7,24 @@
   <meta name="description" content="Fontes de dados, fluxo dos dados, etapas de tratamento, definição de caso e limitações do Registro de Pessoas com Diabetes Mellitus de Porto Alegre." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
 <nav id="topnav">
-  <div class="wrap nav-inner">
-    <a class="nav-brand" href="index.html">
-      <span class="nav-brand-name">RPDM-PA</span>
+  <div class="nav-top">
+    <div class="wrap nav-top-inner">
+      <a class="nav-brand" href="index.html">
+        <img class="nav-mark" src="assets/ilustracoes/marca.svg" alt="" />
+        <span class="nav-brand-name">RPDM-PA</span>
+        <span class="nav-brand-full">Registro de Pessoas com Diabetes Mellitus — Porto Alegre</span>
+      </a>
       <span class="nav-brand-sub">UFRGS / SMS-PMPA</span>
-    </a>
-    <ul class="nav-links">
+    </div>
+  </div>
+  <div class="nav-bar">
+    <ul class="wrap nav-links">
       <li><a href="index.html">Início</a></li>
       <li><a href="sobre.html">Sobre</a></li>
       <li><a href="dados.html">Dados</a></li>
@@ -26,89 +32,95 @@
       <li><a href="publicacoes.html">Publicações</a></li>
       <li><a href="transparencia.html">Transparência</a></li>
       <li><a href="equipe.html">Equipe</a></li>
-      <li><a href="contato.html">Contato</a></li>
+      <li class="nav-cta"><a href="contato.html">Contato</a></li>
     </ul>
   </div>
 </nav>
 
 <main class="main">
 
-<section id="metodologia" class="section alt">
-  <div class="wrap">
-    <div class="section-header">
-      <div class="section-label">Metodologia</div>
-      <h2 class="section-title">Desenho e métodos do registro</h2>
+<section id="metodologia">
+  <header class="banner banner-navy">
+    <div class="wrap banner-inner">
+      <h1 class="banner-title">Metodologia</h1>
+      <img class="banner-art" src="assets/ilustracoes/banner-metodologia.svg" alt="" />
     </div>
-    <div class="method-layout">
-      <nav class="method-nav" aria-label="Índice da metodologia">
-        <a href="#m-sources">Fontes de dados</a>
-        <a href="#m-flow">Fluxo dos dados</a>
-        <a href="#m-steps">Etapas de tratamento</a>
-        <a href="#m-case">Definição de caso</a>
-        <a href="#m-limits">Limitações</a>
-      </nav>
-      <div class="method-content">
-        <section id="m-sources">
-          <h2>Fontes de dados</h2>
-          <p>O registro é construído a partir de dados assistenciais, regulatórios e de vigilância dos sistemas de informação da Secretaria Municipal de Saúde de Porto Alegre (SMS-POA), com janela temporal histórica de 2016 em diante.</p>
-          <p>São 12 fontes de dados, provenientes de 7 sistemas de informação. Para cada fonte, indica-se o registro de interesse utilizado na identificação das pessoas com diabetes.</p>
-          <div class="table-wrap">
-            <table class="data-table">
-              <thead>
-                <tr><th>Nº</th><th>Fonte de dados</th><th>Registro de interesse</th><th>Sistema</th></tr>
-              </thead>
-              <tbody>
-                <tr><td>1</td><td>Atendimentos individuais da APS</td><td>CID, CIAP, medicamento/item prescrito</td><td>e-SUS PEC</td></tr>
-                <tr><td>2</td><td>Procedimentos da APS</td><td>Procedimento</td><td>e-SUS PEC</td></tr>
-                <tr><td>3</td><td>Medicamentos dispensados</td><td>Medicamento/item dispensado</td><td>DIS</td></tr>
-                <tr><td>4</td><td>Consultas especializadas</td><td>CID</td><td>GERCON Consultas</td></tr>
-                <tr><td>5</td><td>Exames ambulatoriais regulados</td><td>CID</td><td>GERCON Exames</td></tr>
-                <tr><td>6</td><td>Exames ambulatoriais não regulados</td><td>CID</td><td>GERCON Exames</td></tr>
-                <tr><td>7</td><td>Inscrição em programas de saúde</td><td>Programa</td><td>GERCON Programas</td></tr>
-                <tr><td>8</td><td>Internações — solicitações</td><td>CID</td><td>GERINT Solicitações</td></tr>
-                <tr><td>9</td><td>Internações — faturamento</td><td>CID</td><td>GERINT Faturamento</td></tr>
-                <tr><td>10</td><td>Procedimentos de alta complexidade</td><td>CID</td><td>GERPAC</td></tr>
-                <tr><td>11</td><td>Atendimentos ambulatoriais de urgência</td><td>CID, sintoma</td><td>SIHO</td></tr>
-                <tr><td>12</td><td>Registro de óbitos</td><td>CID</td><td>SIM</td></tr>
-              </tbody>
-            </table>
-          </div>
-          <p class="table-note">APS: Atenção Primária à Saúde. CIAP: Classificação Internacional de Atenção Primária. CID: Classificação Internacional de Doenças. DIS: sistema de dispensação de medicamentos. e-SUS PEC: Prontuário Eletrônico do Cidadão do e-SUS APS. GERCON: Gerenciamento de Consultas. GERINT: Gerenciamento de Internações. GERPAC: Gerenciamento de Procedimentos de Alta Complexidade. SIHO: Sistema de Informações Hospitalares (base municipal). SIM: Sistema de Informações sobre Mortalidade.</p>
-        </section>
-        <section id="m-flow">
-          <h2>Fluxo dos dados</h2>
-          <p>Os dados percorrem o seguinte caminho, da origem nos sistemas da SMS-POA até os produtos do registro:</p>
-          <ol class="step-list">
-            <li><span class="step-num">1</span><div><strong>Origem</strong><p>As informações são geradas nos sistemas de informação da SMS-POA, mantidos na infraestrutura da PROCEMPA.</p></div></li>
-            <li><span class="step-num">2</span><div><strong>Lago de dados da SMS</strong><p>Os dados de interesse são consolidados em um lago de dados de uso interno da Secretaria. Essas etapas já fazem parte da rotina da Prefeitura.</p></div></li>
-            <li><span class="step-num">3</span><div><strong>Repositório do registro</strong><p>Os dados relevantes para o registro são separados em um repositório específico.</p></div></li>
-            <li><span class="step-num">4</span><div><strong>Transferência segura</strong><p>A partir desse repositório, os dados são transferidos de forma automatizada e segura para o ambiente do Centro de Processamento de Dados da UFRGS (CPD UFRGS).</p></div></li>
-            <li><span class="step-num">5</span><div><strong>Tratamento e produtos</strong><p>Na UFRGS, os dados passam pelas etapas de tratamento descritas abaixo e alimentam painéis, análises e publicações, acessados apenas por pesquisadores e servidores autorizados.</p></div></li>
-          </ol>
-          <p>Está prevista a migração das soluções desenvolvidas para o ambiente de produção da SMS-POA, seja por transferência tecnológica, seja pelo compartilhamento das regras validadas.</p>
-          <p>O processamento utiliza as linguagens Python e R, banco de dados PostgreSQL e painéis no Apache Superset.</p>
-        </section>
-        <section id="m-steps">
-          <h2>Etapas de tratamento</h2>
-          <p>No ambiente da UFRGS, os dados são transformados e enriquecidos em cinco etapas, que geram as principais bases de dados do registro.</p>
-          <ol class="step-list">
-            <li><span class="step-num">1</span><div><strong>Transferência e ingestão</strong><p>Os dados das fontes primárias são recebidos e armazenados no ambiente do registro.</p></div></li>
-            <li><span class="step-num">2</span><div><strong>Eventos de diabetes</strong><p>Em cada fonte, são selecionados os eventos relacionados ao diabetes, a partir dos registros de interesse: CID, CIAP, procedimentos, medicamentos prescritos ou dispensados, programas de saúde e sintomas.</p></div></li>
-            <li><span class="step-num">3a</span><div><strong>Pessoas com diabetes</strong><p>Os eventos são deduplicados e agrupados por pessoa, formando o conjunto das pessoas com diabetes.</p></div></li>
-            <li><span class="step-num">3b</span><div><strong>Enriquecimento dos dados</strong><p>O conjunto de pessoas recebe informações complementares, como sexo, raça/cor, idade e cadastro na Atenção Primária à Saúde.</p></div></li>
-            <li><span class="step-num">4</span><div><strong>Eventos das pessoas com diabetes</strong><p>Para as pessoas identificadas, são reunidos todos os eventos em saúde registrados nas fontes, e não apenas os relacionados ao diabetes.</p></div></li>
-            <li><span class="step-num">5</span><div><strong>Fatores de risco</strong><p>A partir desses eventos, são identificados fatores de risco das pessoas com diabetes. [Detalhar quais fatores são considerados.]</p></div></li>
-          </ol>
-        </section>
-        <section id="m-case">
-          <h2>Definição de caso</h2>
-          <p>Critério macro de inclusão: pessoas naturais, residentes em Porto Alegre, que possuam ao menos um evento em saúde relacionado ao diabetes (por exemplo: atendimento, exame, prescrição, dispensação ou internação) em qualquer uma das fontes de dados.</p>
-          <p>[Detalhar os códigos CID, CIAP, procedimentos e medicamentos considerados em cada fonte.]</p>
-        </section>
-        <section id="m-limits">
-          <h2>Limitações</h2>
-          <p>O registro cobre usuários do sistema público de saúde; pessoas atendidas exclusivamente no setor privado podem não ser identificadas. Outras limitações incluem sub-registro variável entre sistemas e períodos e qualidade do endereço registrado.</p>
-        </section>
+  </header>
+
+  <div class="page-body">
+    <div class="wrap">
+      <h2 class="rule-title">Desenho e métodos do registro</h2>
+      <div class="method-layout">
+        <nav class="method-nav" aria-label="Índice da metodologia">
+          <a href="#m-sources">Fontes de dados</a>
+          <a href="#m-flow">Fluxo dos dados</a>
+          <a href="#m-steps">Etapas de tratamento</a>
+          <a href="#m-case">Definição de caso</a>
+          <a href="#m-limits">Limitações</a>
+        </nav>
+        <div class="method-content">
+          <section id="m-sources">
+            <h2>Fontes de dados</h2>
+            <p>O registro é construído a partir de dados assistenciais, regulatórios e de vigilância dos sistemas de informação da Secretaria Municipal de Saúde de Porto Alegre (SMS-POA), com janela temporal histórica de 2016 em diante.</p>
+            <p>São 12 fontes de dados, provenientes de 7 sistemas de informação. Para cada fonte, indica-se o registro de interesse utilizado na identificação das pessoas com diabetes.</p>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr><th>Nº</th><th>Fonte de dados</th><th>Registro de interesse</th><th>Sistema</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>1</td><td>Atendimentos individuais da APS</td><td>CID, CIAP, medicamento/item prescrito</td><td>e-SUS PEC</td></tr>
+                  <tr><td>2</td><td>Procedimentos da APS</td><td>Procedimento</td><td>e-SUS PEC</td></tr>
+                  <tr><td>3</td><td>Medicamentos dispensados</td><td>Medicamento/item dispensado</td><td>DIS</td></tr>
+                  <tr><td>4</td><td>Consultas especializadas</td><td>CID</td><td>GERCON Consultas</td></tr>
+                  <tr><td>5</td><td>Exames ambulatoriais regulados</td><td>CID</td><td>GERCON Exames</td></tr>
+                  <tr><td>6</td><td>Exames ambulatoriais não regulados</td><td>CID</td><td>GERCON Exames</td></tr>
+                  <tr><td>7</td><td>Inscrição em programas de saúde</td><td>Programa</td><td>GERCON Programas</td></tr>
+                  <tr><td>8</td><td>Internações — solicitações</td><td>CID</td><td>GERINT Solicitações</td></tr>
+                  <tr><td>9</td><td>Internações — faturamento</td><td>CID</td><td>GERINT Faturamento</td></tr>
+                  <tr><td>10</td><td>Procedimentos de alta complexidade</td><td>CID</td><td>GERPAC</td></tr>
+                  <tr><td>11</td><td>Atendimentos ambulatoriais de urgência</td><td>CID, sintoma</td><td>SIHO</td></tr>
+                  <tr><td>12</td><td>Registro de óbitos</td><td>CID</td><td>SIM</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="table-note">APS: Atenção Primária à Saúde. CIAP: Classificação Internacional de Atenção Primária. CID: Classificação Internacional de Doenças. DIS: sistema de dispensação de medicamentos. e-SUS PEC: Prontuário Eletrônico do Cidadão do e-SUS APS. GERCON: Gerenciamento de Consultas. GERINT: Gerenciamento de Internações. GERPAC: Gerenciamento de Procedimentos de Alta Complexidade. SIHO: Sistema de Informações Hospitalares (base municipal). SIM: Sistema de Informações sobre Mortalidade.</p>
+          </section>
+          <section id="m-flow">
+            <h2>Fluxo dos dados</h2>
+            <p>Os dados percorrem o seguinte caminho, da origem nos sistemas da SMS-POA até os produtos do registro:</p>
+            <ol class="step-list">
+              <li><span class="step-num">1</span><div><strong>Origem</strong><p>As informações são geradas nos sistemas de informação da SMS-POA, mantidos na infraestrutura da PROCEMPA.</p></div></li>
+              <li><span class="step-num">2</span><div><strong>Lago de dados da SMS</strong><p>Os dados de interesse são consolidados em um lago de dados de uso interno da Secretaria. Essas etapas já fazem parte da rotina da Prefeitura.</p></div></li>
+              <li><span class="step-num">3</span><div><strong>Repositório do registro</strong><p>Os dados relevantes para o registro são separados em um repositório específico.</p></div></li>
+              <li><span class="step-num">4</span><div><strong>Transferência segura</strong><p>A partir desse repositório, os dados são transferidos de forma automatizada e segura para o ambiente do Centro de Processamento de Dados da UFRGS (CPD UFRGS).</p></div></li>
+              <li><span class="step-num">5</span><div><strong>Tratamento e produtos</strong><p>Na UFRGS, os dados passam pelas etapas de tratamento descritas abaixo e alimentam painéis, análises e publicações, acessados apenas por pesquisadores e servidores autorizados.</p></div></li>
+            </ol>
+            <p>Está prevista a migração das soluções desenvolvidas para o ambiente de produção da SMS-POA, seja por transferência tecnológica, seja pelo compartilhamento das regras validadas.</p>
+            <p>O processamento utiliza as linguagens Python e R, banco de dados PostgreSQL e painéis no Apache Superset.</p>
+          </section>
+          <section id="m-steps">
+            <h2>Etapas de tratamento</h2>
+            <p>No ambiente da UFRGS, os dados são transformados e enriquecidos em cinco etapas, que geram as principais bases de dados do registro.</p>
+            <ol class="step-list">
+              <li><span class="step-num">1</span><div><strong>Transferência e ingestão</strong><p>Os dados das fontes primárias são recebidos e armazenados no ambiente do registro.</p></div></li>
+              <li><span class="step-num">2</span><div><strong>Eventos de diabetes</strong><p>Em cada fonte, são selecionados os eventos relacionados ao diabetes, a partir dos registros de interesse: CID, CIAP, procedimentos, medicamentos prescritos ou dispensados, programas de saúde e sintomas.</p></div></li>
+              <li><span class="step-num">3a</span><div><strong>Pessoas com diabetes</strong><p>Os eventos são deduplicados e agrupados por pessoa, formando o conjunto das pessoas com diabetes.</p></div></li>
+              <li><span class="step-num">3b</span><div><strong>Enriquecimento dos dados</strong><p>O conjunto de pessoas recebe informações complementares, como sexo, raça/cor, idade e cadastro na Atenção Primária à Saúde.</p></div></li>
+              <li><span class="step-num">4</span><div><strong>Eventos das pessoas com diabetes</strong><p>Para as pessoas identificadas, são reunidos todos os eventos em saúde registrados nas fontes, e não apenas os relacionados ao diabetes.</p></div></li>
+              <li><span class="step-num">5</span><div><strong>Fatores de risco</strong><p>A partir desses eventos, são identificados fatores de risco das pessoas com diabetes. [Detalhar quais fatores são considerados.]</p></div></li>
+            </ol>
+          </section>
+          <section id="m-case">
+            <h2>Definição de caso</h2>
+            <p>Critério macro de inclusão: pessoas naturais, residentes em Porto Alegre, que possuam ao menos um evento em saúde relacionado ao diabetes (por exemplo: atendimento, exame, prescrição, dispensação ou internação) em qualquer uma das fontes de dados.</p>
+            <p>[Detalhar os códigos CID, CIAP, procedimentos e medicamentos considerados em cada fonte.]</p>
+          </section>
+          <section id="m-limits">
+            <h2>Limitações</h2>
+            <p>O registro cobre usuários do sistema público de saúde; pessoas atendidas exclusivamente no setor privado podem não ser identificadas. Outras limitações incluem sub-registro variável entre sistemas e períodos e qualidade do endereço registrado.</p>
+          </section>
+        </div>
       </div>
     </div>
   </div>
@@ -117,16 +129,17 @@
 </main>
 
 <footer>
-  <div class="wrap">
+  <div class="wrap footer-inner">
     <div class="footer-left">
+      <img class="footer-mark" src="assets/ilustracoes/marca.svg" alt="" />
       <strong>Registro de Pessoas com Diabetes Mellitus — Porto Alegre</strong>
       <p>UFRGS / PPGEPI / SMS-PMPA — Porto Alegre, RS</p>
     </div>
-    <div class="footer-links">
-      <a href="transparencia.html">Transparência</a>
-      <a href="metodologia.html">Metodologia</a>
-      <a href="contato.html">Contato</a>
-    </div>
+    <ul class="footer-links">
+      <li><a href="transparencia.html">Transparência</a></li>
+      <li><a href="metodologia.html">Metodologia</a></li>
+      <li><a href="contato.html">Contato</a></li>
+    </ul>
   </div>
 </footer>
 

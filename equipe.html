@@ -7,18 +7,24 @@
   <meta name="description" content="Pesquisadores, bolsistas e instituições parceiras do Registro de Pessoas com Diabetes Mellitus — Porto Alegre." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
 <nav id="topnav">
-  <div class="wrap nav-inner">
-    <a class="nav-brand" href="index.html">
-      <span class="nav-brand-name">RPDM-PA</span>
+  <div class="nav-top">
+    <div class="wrap nav-top-inner">
+      <a class="nav-brand" href="index.html">
+        <img class="nav-mark" src="assets/ilustracoes/marca.svg" alt="" />
+        <span class="nav-brand-name">RPDM-PA</span>
+        <span class="nav-brand-full">Registro de Pessoas com Diabetes Mellitus — Porto Alegre</span>
+      </a>
       <span class="nav-brand-sub">UFRGS / SMS-PMPA</span>
-    </a>
-    <ul class="nav-links">
+    </div>
+  </div>
+  <div class="nav-bar">
+    <ul class="wrap nav-links">
       <li><a href="index.html">Início</a></li>
       <li><a href="sobre.html">Sobre</a></li>
       <li><a href="dados.html">Dados</a></li>
@@ -26,35 +32,41 @@
       <li><a href="publicacoes.html">Publicações</a></li>
       <li><a href="transparencia.html">Transparência</a></li>
       <li><a href="equipe.html" class="active" aria-current="page">Equipe</a></li>
-      <li><a href="contato.html">Contato</a></li>
+      <li class="nav-cta"><a href="contato.html">Contato</a></li>
     </ul>
   </div>
 </nav>
 
 <main class="main">
 
-<section id="equipe" class="section">
-  <div class="wrap">
-    <div class="section-header">
-      <div class="section-label">Equipe e Parceiros</div>
-      <h2 class="section-title">As pessoas por trás do registro</h2>
+<section id="equipe">
+  <header class="banner banner-blue banner-people">
+    <div class="wrap">
+      <h1 class="banner-title">Equipe e Parceiros</h1>
+      <img class="banner-people-art" src="assets/ilustracoes/banner-equipe.svg" alt="" />
     </div>
-    <div class="team-grid">
-      <div class="team-card"><div class="team-avatar">BD</div><h4>Bruce Bartholow Duncan</h4><p>Docente convidado — PPGEPI/UFRGS</p><span class="team-role">Coordenador do projeto</span></div>
-      <div class="team-card"><div class="team-avatar">MS</div><h4>Maria Inês Schmidt</h4><p>Docente convidada — PPGEPI/UFRGS</p><span class="team-role">Vice-coordenadora do projeto</span></div>
-      <div class="team-card"><div class="team-avatar">RD</div><h4>Rafael Dal Moro</h4><p>Pós-doutorando — PPGEPI/UFRGS</p><span class="team-role">Pesquisador ponto focal</span></div>
-      <div class="team-card"><div class="team-avatar">S</div><h4>Scheine [sobrenome]</h4><p>[Vínculo]</p><span class="team-role">[Função no projeto]</span></div>
-      <div class="team-card"><div class="team-avatar">P</div><h4>Paula [sobrenome]</h4><p>[Vínculo]</p><span class="team-role">[Função no projeto]</span></div>
-      <div class="team-card"><div class="team-avatar">SMS</div><h4>[Nome]</h4><p>Secretaria Municipal de Saúde de Porto Alegre</p><span class="team-role">[Função no projeto]</span></div>
-      <div class="team-card"><div class="team-avatar">LD</div><h4>Luísa Dorneles</h4><p>Iniciação Científica — Estatística</p><span class="team-role">Bolsista IC</span></div>
-      <div class="team-card"><div class="team-avatar">GC</div><h4>Gabriel Costa</h4><p>Iniciação Científica — Estatística</p><span class="team-role">Bolsista IC</span></div>
+  </header>
+
+  <div class="page-body page-gray">
+    <div class="wrap">
+      <h2 class="rule-title">As pessoas por trás do registro</h2>
+      <div class="team-grid">
+        <div class="team-card"><div class="team-avatar">BD</div><h4>Bruce Bartholow Duncan</h4><p>Docente convidado — PPGEPI/UFRGS</p><span class="team-role">Coordenador do projeto</span></div>
+        <div class="team-card"><div class="team-avatar">MS</div><h4>Maria Inês Schmidt</h4><p>Docente convidada — PPGEPI/UFRGS</p><span class="team-role">Vice-coordenadora do projeto</span></div>
+        <div class="team-card"><div class="team-avatar">RD</div><h4>Rafael Dal Moro</h4><p>Pós-doutorando — PPGEPI/UFRGS</p><span class="team-role">Pesquisador ponto focal</span></div>
+        <div class="team-card"><div class="team-avatar">S</div><h4>Scheine [sobrenome]</h4><p>[Vínculo]</p><span class="team-role">[Função no projeto]</span></div>
+        <div class="team-card"><div class="team-avatar">P</div><h4>Paula [sobrenome]</h4><p>[Vínculo]</p><span class="team-role">[Função no projeto]</span></div>
+        <div class="team-card"><div class="team-avatar">SMS</div><h4>[Nome]</h4><p>Secretaria Municipal de Saúde de Porto Alegre</p><span class="team-role">[Função no projeto]</span></div>
+        <div class="team-card"><div class="team-avatar">LD</div><h4>Luísa Dorneles</h4><p>Iniciação Científica — Estatística</p><span class="team-role">Bolsista IC</span></div>
+        <div class="team-card"><div class="team-avatar">GC</div><h4>Gabriel Costa</h4><p>Iniciação Científica — Estatística</p><span class="team-role">Bolsista IC</span></div>
+      </div>
     </div>
   </div>
 
   <!-- LOGOS -->
   <div class="institutions">
     <div class="wrap">
-      <div class="section-label">Realização</div>
+      <h2 class="institutions-label">Realização</h2>
       <div class="logo-row">
         <img src="assets/logo-ufrgs-pb.png" class="logo-ufrgs" alt="UFRGS — Universidade Federal do Rio Grande do Sul" />
         <img src="assets/logo-ppgepi-pb.png" class="logo-ppgepi" alt="PPGEPI — Programa de Pós-Graduação em Epidemiologia" />
@@ -67,16 +79,17 @@
 </main>
 
 <footer>
-  <div class="wrap">
+  <div class="wrap footer-inner">
     <div class="footer-left">
+      <img class="footer-mark" src="assets/ilustracoes/marca.svg" alt="" />
       <strong>Registro de Pessoas com Diabetes Mellitus — Porto Alegre</strong>
       <p>UFRGS / PPGEPI / SMS-PMPA — Porto Alegre, RS</p>
     </div>
-    <div class="footer-links">
-      <a href="transparencia.html">Transparência</a>
-      <a href="metodologia.html">Metodologia</a>
-      <a href="contato.html">Contato</a>
-    </div>
+    <ul class="footer-links">
+      <li><a href="transparencia.html">Transparência</a></li>
+      <li><a href="metodologia.html">Metodologia</a></li>
+      <li><a href="contato.html">Contato</a></li>
+    </ul>
   </div>
 </footer>
 

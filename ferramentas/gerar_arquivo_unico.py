@@ -41,7 +41,7 @@ doc = re.sub(r'href="([^"]+)"', fix_href, doc)
 
 # imagens embutidas (no HTML e no CSS)
 def data_uri(path):
-    mime = "image/jpeg" if path.endswith((".jpg", ".jpeg")) else "image/png"
+    mime = "image/jpeg" if path.endswith((".jpg", ".jpeg")) else "image/svg+xml" if path.endswith(".svg") else "image/png"
     return f"data:{mime};base64," + base64.b64encode((SITE / path).read_bytes()).decode()
 for img in set(re.findall(r'src="(assets/[^"]+)"', doc)):
     doc = doc.replace(f'src="{img}"', f'src="{data_uri(img)}"')
@@ -56,15 +56,15 @@ css += """
    Safari antes de 15.4) a regra inteira seria descartada e TODAS as páginas
    sumiriam. Sem suporte, as páginas aparecem uma embaixo da outra e o menu
    rola até a página clicada. */
-main > section { scroll-margin-top: var(--nav-h); }
+main > section { scroll-margin-top: var(--bar-h); }
 @supports selector(:has(a)) {
 main > section { display: none; }
 main > section:target,
 main > section:has(:target),
 main:not(:has(:target)) > #inicio { display: block; }
 """ + ",\n".join(f'body:has(#{i}:target, #{i} :target) .nav-links a[href="#{i}"]' for i in ids) + \
-""" { color: var(--blue); border-bottom-color: var(--blue); }
-body:not(:has(main :target)) .nav-links a[href="#inicio"] { color: var(--blue); border-bottom-color: var(--blue); }
+""" { color: var(--white); box-shadow: inset 0 -4px 0 var(--yellow); }
+body:not(:has(main :target)) .nav-links a[href="#inicio"] { color: var(--white); box-shadow: inset 0 -4px 0 var(--yellow); }
 }
 """
 
