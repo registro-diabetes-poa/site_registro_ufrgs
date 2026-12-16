@@ -194,10 +194,12 @@ main { padding-top: var(--nav-h); }
 .pub-pane { display: none; }
 #tab-artigos:checked ~ .pub-tabs label[for="tab-artigos"],
 #tab-boletins:checked ~ .pub-tabs label[for="tab-boletins"],
-#tab-tccs:checked ~ .pub-tabs label[for="tab-tccs"] { color: var(--blue); border-bottom-color: var(--blue); font-weight: 600; }
+#tab-tccs:checked ~ .pub-tabs label[for="tab-tccs"],
+#tab-apresentacoes:checked ~ .pub-tabs label[for="tab-apresentacoes"] { color: var(--blue); border-bottom-color: var(--blue); font-weight: 600; }
 #tab-artigos:checked ~ #artigos,
 #tab-boletins:checked ~ #boletins,
-#tab-tccs:checked ~ #tccs { display: block; }
+#tab-tccs:checked ~ #tccs,
+#tab-apresentacoes:checked ~ #apresentacoes { display: block; }
 .pub-tabs-wrap > input:focus-visible ~ .pub-tabs { outline: 2px solid var(--blue); outline-offset: 4px; }
 .pub-item { padding: 28px 0; border-bottom: 1px solid var(--line); text-align: center; }
 .pub-item h4 { font-size: 22px; font-weight: 700; font-stretch: 92%; margin: 6px 0 8px; }
