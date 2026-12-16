@@ -18,7 +18,7 @@ def sid(name): return sec_id.get(name, name)
 sections = []
 for name in order:
     h = (SITE / f"{name}.html").read_text(encoding="utf-8")
-    m = re.search(r'<main class="main">\s*(<section id="([\w-]+)">.*</section>)\s*</main>', h, re.S)
+    m = re.search(r'<main class="main">\s*(<section id="([\w-]+)"[^>]*>.*</section>)\s*</main>', h, re.S)
     assert m and m.group(2) == sid(name), name
     sections.append(m.group(1))
 body = "\n\n".join(sections)
@@ -63,8 +63,8 @@ main > section:target,
 main > section:has(:target),
 main:not(:has(:target)) > #inicio { display: block; }
 """ + ",\n".join(f'body:has(#{i}:target, #{i} :target) .nav-links a[href="#{i}"]' for i in ids) + \
-""" { color: var(--blue-dark); background: #DDE8F5; font-weight: 600; }
-body:not(:has(main :target)) .nav-links a[href="#inicio"] { color: var(--blue-dark); background: #DDE8F5; font-weight: 600; }
+""" { color: var(--blue); border-bottom-color: var(--blue); }
+body:not(:has(main :target)) .nav-links a[href="#inicio"] { color: var(--blue); border-bottom-color: var(--blue); }
 }
 """
 
