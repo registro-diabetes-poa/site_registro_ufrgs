@@ -328,6 +328,9 @@ h1, h2, h3, h4 { font-family: var(--display); font-weight: 600; color: var(--nav
 .team-card:nth-child(5n+5) .team-avatar { background: var(--yellow); color: var(--navy); }
 .team-card h4 { font-size: 19px; }
 .team-card p { font-size: 15px; color: var(--muted); }
+/* card só com o nome (vínculo ainda a definir): nome centrado ao lado do avatar */
+.team-card-nome { align-items: center; }
+.team-card-nome .team-avatar { grid-row: auto; }
 .team-role { justify-self: start; margin-top: 8px; padding: 3px 12px; border-radius: 999px; background: var(--gray); color: var(--navy); font-size: 13px; font-weight: 500; }
 
 /* CONTATO */
