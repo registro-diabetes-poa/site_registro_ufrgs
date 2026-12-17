@@ -41,7 +41,8 @@ doc = re.sub(r'href="([^"]+)"', fix_href, doc)
 
 # imagens embutidas (no HTML e no CSS)
 def data_uri(path):
-    mime = "image/jpeg" if path.endswith((".jpg", ".jpeg")) else "image/svg+xml" if path.endswith(".svg") else "image/png"
+    ext = path.rsplit(".", 1)[-1].lower()
+    mime = {"jpg": "image/jpeg", "jpeg": "image/jpeg", "svg": "image/svg+xml", "webp": "image/webp"}.get(ext, "image/png")
     return f"data:{mime};base64," + base64.b64encode((SITE / path).read_bytes()).decode()
 for img in set(re.findall(r'src="(assets/[^"]+)"', doc)):
     doc = doc.replace(f'src="{img}"', f'src="{data_uri(img)}"')
@@ -63,8 +64,9 @@ main > section:target,
 main > section:has(:target),
 main:not(:has(:target)) > #inicio { display: block; }
 """ + ",\n".join(f'body:has(#{i}:target, #{i} :target) .nav-links a[href="#{i}"]' for i in ids) + \
-""" { color: var(--white); box-shadow: inset 0 -4px 0 var(--yellow); }
-body:not(:has(main :target)) .nav-links a[href="#inicio"] { color: var(--white); box-shadow: inset 0 -4px 0 var(--yellow); }
+""" { color:#145e6b;background:#fff;box-shadow:inset 0 -3px #24806D; }
+body:has(#contato:target, #contato :target) .nav-links .nav-cta a { background:#FFF2BD;box-shadow:inset 0 -3px #24806D; }
+body:not(:has(main :target)) .nav-links a[href="#inicio"] { color:#145e6b;background:#fff;box-shadow:inset 0 -3px #24806D; }
 }
 """
 

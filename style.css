@@ -1,7 +1,7 @@
 /* RPDM-PA — folha de estilos (dez/2026)
    Referências: site do ELSA-Brasil (Roboto, azul, pictogramas de pessoas) e modelos
    com painéis de cor sólida sobre a foto e cards com imagem no topo.
-   Títulos em Poppins, texto em Roboto. Ilustrações SVG na pasta de imagens (ilustracoes). Sem JavaScript. */
+   Conteúdo em Roboto. Menus em Lato. Ilustrações SVG na pasta de imagens (ilustracoes). Sem JavaScript. */
 
 :root {
   --navy:        #1F3448;
@@ -24,7 +24,7 @@
   --bar-h:   52px;   /* barra azul-escura com os links (fica presa no topo) */
   --max:     1120px;
   --gutter:  24px;
-  --display: 'Poppins', 'Segoe UI', system-ui, sans-serif;
+  --display: var(--sans);
   --sans:    'Roboto', 'Segoe UI', system-ui, sans-serif;
 }
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -54,22 +54,22 @@ h1, h2, h3, h4 { font-family: var(--display); font-weight: 600; color: var(--nav
   white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
 }
 .nav-brand-sub { font-size: 13px; font-weight: 500; letter-spacing: .06em; color: var(--muted); white-space: nowrap; }
-.nav-bar { background: var(--navy); overflow-x: auto; scrollbar-width: thin; }
+.nav-bar { background: #EDF2F8; overflow-x: auto; scrollbar-width: thin; }
 .nav-links { list-style: none; display: flex; height: var(--bar-h); }
 .nav-links li { display: flex; flex-shrink: 0; }
 .nav-links a {
   display: flex; align-items: center; padding: 0 16px;
-  font-size: 15px; font-weight: 500; color: rgba(255, 255, 255, .78); text-decoration: none; white-space: nowrap;
+  font-size: 15px; font-weight: 500; color: var(--navy); text-decoration: none; white-space: nowrap;
   transition: color .15s, background .15s;
 }
-.nav-links a:hover { color: var(--white); }
-.nav-links a.active { color: var(--white); box-shadow: inset 0 -4px 0 var(--yellow); }
+.nav-links a:hover { color: var(--blue); }
+.nav-links a.active { color:#145e6b;background:#fff;box-shadow:inset 0 -3px #24806D; }
 .nav-links .nav-cta { margin-left: auto; }
 .nav-links .nav-cta a {
-  padding: 0 28px; background: var(--coral); color: var(--white);
+  padding: 0 28px; background: #FFF2BD; color: var(--navy);
   font-size: 14px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase;
 }
-.nav-links .nav-cta a:hover { background: #A93D29; }
+.nav-links .nav-cta a:hover { background: #FFE695; }
 
 /* ---------- BOTÕES E ETIQUETAS ---------- */
 .btn {
@@ -107,7 +107,7 @@ h1, h2, h3, h4 { font-family: var(--display); font-weight: 600; color: var(--nav
 .hero-credit { position: absolute; top: 14px; right: var(--gutter); font-size: 12px; color: rgba(255, 255, 255, .7); }
 
 /* painéis de cor sólida sobrepostos à foto */
-.mosaic { position: relative; z-index: 1; margin-top: -150px; }
+.mosaic { position: relative; z-index: 1; margin-top: -46px; }
 .mosaic-grid { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
 .panel { padding: 48px 52px; }
 .panel h2 { font-size: 23px; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; line-height: 1.3; }
@@ -167,14 +167,37 @@ h1, h2, h3, h4 { font-family: var(--display); font-weight: 600; color: var(--nav
 .banner-coral  { background: var(--coral); }
 .banner-blue   { background: var(--blue); }
 .banner-sand   { background: var(--sand); }
-.banner-yellow { background: var(--yellow); }
+.banner-yellow { background: linear-gradient(105deg,#FFF2C1,#FFFDF5); }
 .banner-sand .banner-title, .banner-yellow .banner-title { color: var(--navy); }
 .banner-reverse .banner-inner { grid-template-columns: minmax(0, 380px) minmax(0, 1fr); }
 .banner-reverse .banner-art { order: -1; }
 
 /* Sobre: foto clara com o título num bloco escuro */
 .banner-foto { position: relative; isolation: isolate; overflow: hidden; background: var(--white); }
-.banner-foto .banner-bg { position: absolute; inset: 0; z-index: -1; background: url("assets/hero-glicemia.jpg") 70% 45% / cover no-repeat; }
+/* Sweet Life — https://unsplash.com/photos/bPRZiasA8SM */
+.banner-foto .banner-bg { position:absolute; inset:0; z-index:-1; background:url("assets/fotos/sobre-glicosimetro.jpg") 50% 54% / cover no-repeat; }
+
+.panel-photo {position:relative;isolation:isolate;overflow:hidden;background:rgb(var(--shade))}
+.panel-photo .scenery {position:absolute;inset:0 0 0 auto;width:72%;height:100%;object-fit:cover;object-position:50% var(--y);z-index:0}
+.panel-photo::after {content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgb(var(--shade)) 28%,rgba(var(--shade),.84) 38%,rgba(var(--shade),.34) 61%,rgba(var(--shade),.22) 87%,rgba(var(--shade),.32));pointer-events:none}
+.panel-photo .banner-inner {position:relative;z-index:2;grid-template-columns:1fr;min-height:clamp(270px,23vw,380px)}
+.panel-photo .banner-title {text-shadow:0 2px 8px #0004;color:white}
+.panel-photo .banner-source {z-index:3}
+#transparencia .panel-photo .scenery {filter:grayscale(85%) contrast(1.09)}
+@media(min-width:721px) {
+  #transparencia .panel-photo .scenery {width:61%}
+  #transparencia .panel-photo::after {background:linear-gradient(90deg,#454c54 39%,rgba(69,76,84,.8) 46%,rgba(69,76,84,.16) 68%,rgba(69,76,84,.12))}
+}
+#transparencia .panel-photo .banner-title {max-width:13ch}
+#dados .panel-photo .scenery {width:65%}
+#dados .panel-photo::after {background:linear-gradient(90deg,var(--teal) 35%,rgba(36,128,109,.64) 51%,rgba(36,128,109,.34) 82%,rgba(36,128,109,.47))}
+@media(max-width:720px){
+.panel-photo .banner-inner{min-height:245px;align-items:start;padding-top:26px}
+.panel-photo .scenery,#dados .panel-photo .scenery{width:100%}
+.panel-photo::after,#dados .panel-photo::after{background:linear-gradient(155deg,rgba(var(--shade),.96),rgba(var(--shade),.72) 33%,rgba(var(--shade),.17) 78%)}
+#metodologia .panel-photo .scenery{object-position:95% 43%}
+}
+@media(max-width:720px){ #sobre .banner-bg { background-position:44% 62%; } }
 .banner-foto .banner-inner { grid-template-columns: minmax(0, 1fr); min-height: 340px; align-items: end; padding-bottom: 0; }
 .banner-box { justify-self: start; padding: 28px 44px; background: var(--navy); }
 
@@ -338,9 +361,9 @@ h1, h2, h3, h4 { font-family: var(--display); font-weight: 600; color: var(--nav
 .contact-info h3 { margin-bottom: 12px; font-size: 24px; }
 .contact-info > p { margin-bottom: 28px; color: var(--muted); }
 .contact-detail { display: flex; gap: 14px; padding: 16px 0; border-top: 1px solid var(--line); }
-.contact-detail::before { content: ''; flex: 0 0 10px; height: 10px; margin-top: .55em; background: var(--coral); }
+.contact-detail::before { content: ''; flex: 0 0 10px; height: 10px; margin-top: .55em; background: #F3D780; }
 .contact-detail:last-child { border-bottom: 1px solid var(--line); }
-.contact-form { padding: 36px; background: var(--gray); border-top: 6px solid var(--yellow); }
+.contact-form { padding: 36px; background: var(--gray); border-top: 6px solid #F9E5A1; }
 .form-group { margin-bottom: 20px; }
 .form-group label { display: block; margin-bottom: 6px; font-size: 15px; font-weight: 500; color: var(--navy); }
 .form-group input, .form-group textarea, .form-group select {
@@ -352,21 +375,32 @@ h1, h2, h3, h4 { font-family: var(--display); font-weight: 600; color: var(--nav
 .form-group textarea { min-height: 130px; resize: vertical; }
 .btn-primary {
   width: 100%; margin-top: 4px; padding: 14px 24px; border: none; border-radius: 3px; cursor: pointer;
-  background: var(--coral); color: var(--white); font: inherit; font-size: 14px; font-weight: 700; letter-spacing: .07em; text-transform: uppercase;
+  background: #FFF0B3; color: var(--navy); font: inherit; font-size: 14px; font-weight: 700; letter-spacing: .07em; text-transform: uppercase;
   transition: background .15s;
 }
-.btn-primary:hover { background: #A93D29; }
+.btn-primary:hover { background: #FFE695; }
 
 /* ---------- RODAPÉ ---------- */
-footer { padding: 56px 0; background: var(--navy); color: rgba(255, 255, 255, .75); }
+footer { font-family:Lato,Arial,sans-serif; padding: 56px 0; background: #EDF2F8; color: var(--text); }
 .footer-inner { display: flex; justify-content: space-between; align-items: flex-start; gap: 32px 48px; flex-wrap: wrap; }
 .footer-left { display: grid; grid-template-columns: 48px minmax(0, 1fr); column-gap: 16px; max-width: 580px; }
 .footer-mark { grid-row: 1 / span 2; width: 48px; margin-top: 2px; }
-.footer-left strong { font-family: var(--display); font-size: 19px; font-weight: 600; color: var(--white); line-height: 1.3; }
+.footer-left strong { font-size: 19px; font-weight: 700; color: var(--navy); line-height: 1.3; }
 .footer-left p { margin-top: 6px; font-size: 15px; }
 .footer-links { list-style: none; display: flex; flex-wrap: wrap; gap: 12px 28px; padding-top: 4px; }
-.footer-links a { color: var(--white); font-size: 15px; text-decoration: none; box-shadow: inset 0 -2px 0 var(--yellow); }
-.footer-links a:hover { color: var(--yellow); }
+
+.footer-links a { color:#3a5065; font-size:12px; font-weight:700; letter-spacing:.045em; text-transform:uppercase; text-decoration:none; padding:6px 0; }
+.footer-links a:hover, .footer-links a:focus-visible { color:#146957; text-decoration:underline; text-decoration-color:var(--teal); text-decoration-thickness:2px; text-underline-offset:5px; }
+@media(max-width:540px) {
+  footer {padding:36px 0}
+  .footer-left {grid-template-columns:36px 1fr; column-gap:12px}
+  .footer-mark {width:36px}
+  .footer-left strong {font-size:17px}
+  .footer-left p {font-size:13px}
+  .footer-links {width:100%;justify-content:space-between;gap:12px}
+  .footer-links a {font-size:11px;letter-spacing:.025em}
+}
+
 
 /* ---------- RESPONSIVO ---------- */
 @media (max-width: 1040px) {
@@ -393,7 +427,7 @@ footer { padding: 56px 0; background: var(--navy); color: rgba(255, 255, 255, .7
   #hero { min-height: 0; padding: 64px var(--gutter) 180px; }
   .hero-title br { display: none; }
   .hero-question { font-size: 18px; }
-  .mosaic { margin-top: -120px; }
+  .mosaic { margin-top: -44px; }
   .panel { padding: 32px 24px; }
   .stat-num { font-size: 48px; }
   .card-row, .transp-grid, .team-grid, .pub-list { grid-template-columns: minmax(0, 1fr); }
@@ -414,3 +448,91 @@ footer { padding: 56px 0; background: var(--navy); color: rgba(255, 255, 255, .7
   .logo-row img.logo-ppgepi { height: 44px; }
   .logo-row img.logo-sms { height: 60px; }
 }
+
+/* ---------- Ajustes do layout da Luísa (v3, dez/2026) ---------- */
+#publicacoes > .banner {
+  position:relative; isolation:isolate; background:rgb(var(--tint));
+}
+#publicacoes > .banner::before {
+  content:""; position:absolute; inset:0 0 0 28%; z-index:-1;
+  background:linear-gradient(90deg,rgba(var(--tint),1),rgba(var(--tint),.82) 13%,rgba(var(--tint),.39) 43%,rgba(var(--tint),.27) 78%,rgba(var(--tint),.39)),var(--photo) center var(--focus) / cover no-repeat;
+}
+#publicacoes > .banner .banner-inner {
+  grid-template-columns:1fr; min-height:clamp(270px,23vw,380px);
+}
+#publicacoes > .banner .banner-title {text-shadow:0 2px 8px rgba(0,0,0,.23)}
+@media(max-width:900px) {
+  #publicacoes > .banner::before {left:12%}
+}
+@media(max-width:720px) {
+  #publicacoes > .banner::before {
+    left:0; background:linear-gradient(155deg,rgba(var(--tint),.98),rgba(var(--tint),.83) 30%,rgba(var(--tint),.25) 75%),var(--photo) center / cover no-repeat;
+  }
+  #publicacoes > .banner .banner-inner {min-height:240px;align-items:start}
+}
+#sobre .banner-bg::after { content:""; position:absolute; inset:0; background:var(--blue); opacity:.16; }
+.banner-source {position:absolute;bottom:0;right:0;padding:3px 9px;background:rgba(15,29,42,.75);color:white;font:11px/1.5 Arial,sans-serif}
+.banner-source a {color:inherit;text-decoration:none}
+.banner-source a:hover {text-decoration:underline}
+
+#publicacoes > .banner { --tint:194,74,51; --focus:56%; --photo:url("assets/fotos/publicacoes-biblioteca-ufrgs.webp"); }
+
+:root {--top-h:66px;--bar-h:46px}
+#topnav {font-family:Lato,Arial,sans-serif;box-shadow:0 1px 0 #19395921}
+.nav-brand-name {font:700 23px/1 Lato,sans-serif;letter-spacing:.005em;white-space:nowrap}
+.nav-brand-full {font-size:15px;color:#47596a;padding-left:17px;margin-left:4px}
+.nav-brand-sub {font-size:12px;color:#4e6579;letter-spacing:.08em;font-weight:700}
+.nav-bar {background:#f4f7fa;box-shadow:inset 0 1px #dfe6ec;scrollbar-width:none}
+.nav-links {justify-content:space-between}
+.nav-links a,.nav-links .nav-cta a {justify-content:center;gap:8px;padding:0 15px;font:700 13px/1.2 Lato,sans-serif;text-transform:uppercase;letter-spacing:.045em;color:#3a5065}
+.nav-links .nav-cta {margin:0}
+.nav-links .nav-cta a {color:#273d4e;padding:0 20px}
+.nav-links a:hover {color:#155e79;background:#e7eff5}
+.nav-links a:focus-visible {outline:2px solid var(--blue);outline-offset:-3px}
+.nav-links svg {width:16px;height:16px;flex:none}
+@media(max-width:1080px){
+.nav-links a,.nav-links .nav-cta a {padding:0 9px;font-size:12px;letter-spacing:.025em;gap:6px}
+}
+@media(max-width:900px){
+:root{--bar-h:80px;--top-h:54px}
+.nav-links {display:grid;grid-template-columns:1.12fr 1.28fr .87fr 1.18fr;grid-template-rows:1fr 1fr;padding:0;background:linear-gradient(transparent 49%,#e0e8ef 49%,#e0e8ef 50%,transparent 50%)}
+.nav-links a,.nav-links .nav-cta a {padding:0;width:100%;font-size:clamp(10px,2.8vw,12px);letter-spacing:.015em;gap:4px}
+.nav-brand-name{font-size:19px}
+.nav-brand-sub {display:block;font-size:11px;letter-spacing:.03em}
+.nav-mark{width:33px}
+.nav-top-inner,.nav-brand{gap:8px}
+.nav-links svg{width:14px;height:14px}
+}
+@media(max-width:359px){.nav-links a,.nav-links .nav-cta a{font-size:9px}}
+
+/* Contato — sede da SMS, Av. João Pessoa, 325 */
+
+#contato .panel-photo {
+  --altura:clamp(190px,14vw,256px);
+  background:#fff2bd;
+}
+#contato .panel-photo .banner-inner {min-height:var(--altura)}
+#contato .panel-photo .banner-title {color:var(--navy);text-shadow:none}
+#contato .panel-photo .scenery {
+  inset:79% 0 auto auto;
+  width:clamp(780px,65%,1180px);
+  max-width:none;height:auto;
+  transform:translateY(-27.5%);
+  filter:contrast(1.07);
+  mask-image:linear-gradient(90deg,transparent,#000 40%);
+}
+#contato .panel-photo::after {
+  background:linear-gradient(90deg,#fff2bd 16%,rgba(255,235,155,.12) 66%,rgba(255,224,114,.15));
+}
+@media(max-width:900px) {
+  #contato .panel-photo .scenery {left:70%;right:auto;transform:translate(-58%,-27.5%)}
+}
+@media(max-width:720px) {
+  #contato .panel-photo {--altura:208px}
+  #contato .panel-photo .scenery {left:60%;width:840px}
+  #contato .panel-photo::after {background:linear-gradient(158deg,#fff2bd 4%,rgba(255,242,189,.94) 21%,rgba(255,230,136,.13) 64%)}
+}
+
+main p, main li {font-weight:300}
+main h1, main h2, main h3, main h4 {font-weight:400}
+main .method-nav li {font-weight:400}
